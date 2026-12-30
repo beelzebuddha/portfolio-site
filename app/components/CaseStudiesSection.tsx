@@ -22,9 +22,9 @@ type CaseStudyCard = {
 const CARDS: Record<CaseStudyHref, CaseStudyCard> = {
   '/case-studies/dev-insights': {
     company: 'FANNIE MAE · DEVELOPER PLATFORM',
-    tags: ['Research & discovery', 'Design leadership', 'AI tools'],
+    tags: ['Experience strategy', 'Research ops', 'Developer experience'],
     summary:
-      "Leadership knew 3,000+ developers were losing time but couldn't say where. I founded a developer research program, grew its panel from 45 to 450, and turned survey findings into the priorities that lifted deep work 12% and build-and-test 12.5%.",
+      "Fannie Mae's technology division had no reliable way to hear from its 3,000+ developers. I founded a research program, grew its panel from 45 to 450, and gave leadership the evidence that influenced division-wide OKRs.",
     // Live panel diagram from the Dev Insights page (not a screenshot), so it
     // follows the light/dark theme. The thumbnail link is aria-hidden; the
     // card's title and summary carry the content.

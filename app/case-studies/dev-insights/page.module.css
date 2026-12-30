@@ -164,6 +164,40 @@
   width: 100%;
 }
 
+/* Claim headline under a rail label (the section's h2) */
+.claim {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: var(--type-heading-l-size);
+  line-height: var(--type-heading-l-line);
+  letter-spacing: var(--type-heading-l-track);
+  color: var(--muted);
+}
+
+.claim em {
+  display: block;
+  font-style: normal;
+  color: var(--ink);
+}
+
+/* Right column of a claim section: ink lede, muted body */
+.story {
+  flex: 1;
+  min-width: 0;
+  max-width: var(--measure-prose);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  font-family: var(--font-body), sans-serif;
+  font-size: var(--type-prose-size);
+  line-height: var(--type-prose-line);
+  color: var(--muted);
+}
+
+.sectionTight {
+  gap: var(--space-5);
+}
+
 /* --- Two-column rows (My role, Research) -------------------------------- */
 
 .twoCol {
@@ -231,5 +265,17 @@
   }
   .pullCard {
     padding: var(--space-4);
+  }
+  .railRow {
+    gap: var(--space-7);
+  }
+  .claim {
+    font-size: var(--type-pull-size);
+    line-height: var(--type-pull-line);
+    letter-spacing: var(--type-pull-track);
+  }
+  .story {
+    max-width: none;
+    width: 100%;
   }
 }

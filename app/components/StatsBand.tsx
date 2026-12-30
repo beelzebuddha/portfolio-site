@@ -20,7 +20,7 @@ export default function StatsBand() {
             <StatColumn
               label="RESEARCH"
               lead="+12% deep work, +12.5% build and test"
-              continuation="after the first org-wide developer survey I led"
+              continuation="between the first two quarterly surveys I led"
             />
           </div>
           <div className={styles.divider} aria-hidden="true" />

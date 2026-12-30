@@ -20,6 +20,10 @@
   color: var(--ink);
 }
 
+.bg .row {
+  background: var(--bg);
+}
+
 .lead {
   font-weight: 700;
 }
