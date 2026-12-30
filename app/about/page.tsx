@@ -56,8 +56,8 @@ export default function AboutPage() {
                 <h2 className={caseStudy.h2}>How I work</h2>
                 <p>
                   I start with the people who have to use the product. Research
-                  tells me what&apos;s broken. Then I decide what matters most on
-                  each screen, and I test until the design holds up.
+                  tells me what&apos;s broken. Then I decide what matters most
+                  on each screen, and I test until the design holds up.
                 </p>
               </section>
 
@@ -76,8 +76,8 @@ export default function AboutPage() {
                   interactions and get the build close to production-ready. Then
                   it loops: back to Figma to refine, back to code to test it
                   live, until the design holds up under real interaction, not
-                  just a click-through. By the time development picks it up, most
-                  of the ambiguity is gone.
+                  just a click-through. By the time development picks it up,
+                  most of the ambiguity is gone.
                 </p>
                 <p>
                   On this site, I used Claude to edit and structure case study
@@ -93,13 +93,16 @@ export default function AboutPage() {
                   and customer research for Enterprise Developer Experience, a
                   shared-service team building internal tools for 3,000+
                   developers. I founded{' '}
-                  <Link href="/case-studies/dev-insights" className={styles.textLink}>
+                  <Link
+                    href="/case-studies/dev-insights"
+                    className={styles.textLink}
+                  >
                     Dev Insights
                   </Link>
                   , a voice-of-customer program that grew from a 45-developer
-                  panel to 450. Its findings became CIO-level OKRs, and after the
-                  first org-wide developer survey, deep work rose 12% and
-                  build-and-test 12.5%. As Product Owner delegate for Stack
+                  panel to 450. Its findings influenced division-wide OKRs, and
+                  between its first two quarterly surveys, deep work rose 12%
+                  and build-and-test 12.5%. As Product Owner delegate for Stack
                   Overflow Enterprise, I ran the developer engagement program,
                   growing activity 125% and saving 21,000+ developer-hours a
                   quarter.
@@ -108,7 +111,10 @@ export default function AboutPage() {
                   <strong>CGI Federal, 2015–2022.</strong> Seven years of UX
                   leadership on federal platforms, including Medicare.gov&apos;s
                   Physician Compare and{' '}
-                  <Link href="/case-studies/uspto-open-data" className={styles.textLink}>
+                  <Link
+                    href="/case-studies/uspto-open-data"
+                    className={styles.textLink}
+                  >
                     USPTO&apos;s Open Data Initiative
                   </Link>
                   , where accessibility and regulatory compliance were the
@@ -128,17 +134,17 @@ export default function AboutPage() {
                 <h2 className={caseStudy.h2}>How I lead</h2>
                 <p>
                   My leadership approach comes from my art education background.
-                  The techniques that got a room of art students to critique each
-                  other&apos;s work honestly and push past their first draft are
-                  the ones I use with cross-functional teams of developers,
-                  product managers, and designers.
+                  The techniques that got a room of art students to critique
+                  each other&apos;s work honestly and push past their first
+                  draft are the ones I use with cross-functional teams of
+                  developers, product managers, and designers.
                 </p>
                 <p>
                   I&apos;ve led cross-functional teams of eight to twelve and
                   governed design systems across multiple products and
                   organizations. For years I also ran a UX Dinner Meetup for the
-                  NoVA/DC design community, mentoring dozens of designers who were
-                  looking for guidance I was glad to give.
+                  NoVA/DC design community, mentoring dozens of designers who
+                  were looking for guidance I was glad to give.
                 </p>
               </section>
 
@@ -158,7 +164,10 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <EndCTA nextTitle="Dev Insights" nextHref="/case-studies/dev-insights" />
+        <EndCTA
+          nextTitle="Dev Insights"
+          nextHref="/case-studies/dev-insights"
+        />
       </main>
       <SiteFooter />
     </>

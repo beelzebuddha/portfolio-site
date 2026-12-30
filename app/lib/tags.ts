@@ -12,6 +12,9 @@ export const TAGS = [
   'Design systems',
   'Design leadership',
   'AI tools',
+  'Experience strategy',
+  'Research ops',
+  'Developer experience',
 ] as const;
 
 export type Tag = (typeof TAGS)[number];

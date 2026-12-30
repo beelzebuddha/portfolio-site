@@ -22,8 +22,12 @@ const templates = [
     label: 'Feature Discussion template',
     href: 'https://www.figma.com/board/pHTOnnNXSrqizrcO9JiEY7/Feature-Discussion-Template',
   },
-  { num: '05', label: 'Persona template', href: null },
-  { num: '06', label: 'Customer Journey template', href: null },
+  {
+    num: '05',
+    label: 'Customer Journey template',
+    href: 'https://www.figma.com/board/77gww9fI1vSi77JYUnxvAU/Customer-Journey-template?node-id=0-1&t=TCzc9X4mnmoFhZGo-1',
+  },
+  { num: '06', label: 'Persona template', href: null },
   { num: '07', label: 'Usability Test Planning template', href: null },
 ];
 
@@ -34,12 +38,13 @@ export default function ResourcesSection() {
         <SectionHeader label="RESOURCES" />
         <div className={styles.columns}>
           <div className={styles.intro}>
-            <h2 className={styles.heading}>Gathering Data</h2>
+            <h2 className={styles.heading}>For Discovery</h2>
             <p className={styles.body}>
-              These are resources I use to gather the data to help me, the dev
-              team, and stakeholders make informed decisions. These templates
-              are for collaborative exercises — you&apos;re welcome to use with
-              your design team, developers, and business stakeholders.
+              These are some of the resources I use to gather the data to help
+              me, the dev team, and stakeholders make informed decisions. These
+              templates are for collaborative exercises — you&apos;re welcome to
+              use them with your design team, developers, and business
+              stakeholders.
             </p>
           </div>
           <div className={styles.grid}>
@@ -53,9 +58,7 @@ export default function ResourcesSection() {
                   className={styles.cellActive}
                 >
                   <span className={styles.num}>{t.num}</span>
-                  <span className={`${styles.linkLabel} link-underline`}>
-                    {t.label}
-                  </span>
+                  <span className={styles.linkLabel}>{t.label}</span>
                   <span className="sr-only">(opens in a new tab)</span>
                 </a>
               ) : (
